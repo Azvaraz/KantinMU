@@ -1,0 +1,16 @@
+# Kredensial database asli (JANGAN pernah di-commit ke GitHub)
+db_env.php
+
+# Foto unggahan produksi & QRIS asli penjual (pertahankan placeholder dan index.php)
+uploads/qris/*
+!uploads/qris/index.php
+!uploads/qris/qris_placeholder.svg
+uploads/menu/*
+!uploads/menu/index.php
+
+# File bawaan OS, editor, dan log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
