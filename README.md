@@ -71,3 +71,16 @@ kantinmu/
 * **Proteksi SQL Injection & XSS:** Seluruh query memakai PDO Prepared Statements dan output HTML di-escape menggunakan `htmlspecialchars`.
 * **Proteksi CSRF:** Seluruh form `POST` dilindungi token CSRF acak per sesi (`hash_equals`).
 * **Keamanan Upload & Direktori:** Validasi ekstensi, ukuran maksimal 3 MB, verifikasi `getimagesize()`, serta proteksi `403 Forbidden` pada subfolder `uploads/`.
+
+## Tim Pengembang
+
+Proyek akhir mata kuliah **Transformasi Digital (Kelas A)** — Program Studi Sistem Informasi, Fakultas Komunikasi dan Informatika, Universitas Muhammadiyah Surakarta (2026/2027):
+
+* **Laizza Natta Fatdaja** (L300240049) — *Project Manager & Business Analyst*
+* **Muhammad Prima Fajar Aryuando** (L300240053) — *System Analyst & Database Designer*
+* **Rizky Surya Rumboko Mukti** (L300240038) — *Lead Full-Stack Developer*
+* **Septiano Akbar Saputra** (L300240020) — *UI/UX Designer & QA / Usability Tester*
+
+## Lisensi & Catatan Akademik
+
+Dikembangkan untuk studi kasus digitalisasi operasional **Warung Payung Hijau (Kantin Teknik UMS)**. Kode sumber bersifat terbuka untuk keperluan pembelajaran dan pengembangan sistem informasi UMKM.
