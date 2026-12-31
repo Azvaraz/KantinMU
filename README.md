@@ -1,4 +1,4 @@
-# KantinMU — Warung Payung Hijau (Kantin Teknik UMS)
+# KantinMU — Warung Payung Hijau Mbak Ayuk (Kantin Teknik UMS)
 
 Aplikasi pemesanan makanan dan manajemen antrean berbasis web untuk **Warung Payung Hijau (Kantin Teknik UMS)**. Dirancang untuk memangkas waktu tunggu mahasiswa di sela jam kuliah melalui layanan **Self-Pickup Counter**, **Drop-Point Kloter Kampus**, verifikasi pembayaran 1-klik, dan **Layar Dapur (KDS)** dengan *Smart Kitchen Batching*.
 
